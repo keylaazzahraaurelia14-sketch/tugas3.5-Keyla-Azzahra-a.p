@@ -63,59 +63,66 @@
 
 <body id="body">
 
-  <!-- NAVBAR -->
-  <nav class="navbar bg-white shadow-sm sticky top-0 z-50">
-    <div class="max-w-6xl mx-auto px-6 py-5 flex flex-wrap justify-between items-center gap-4">
+  
+<!-- NAVBAR VIRELLA AI -->
+<nav class="sticky top-0 z-50 bg-white/85 dark:bg-[#30232d]/90 backdrop-blur-md border-b border-pink-100 dark:border-[#59404f]">
 
-      <h1 class="text-2xl font-extrabold text-pink-500">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+
+    <!-- BRAND / LOGO -->
+    <div class="flex items-center space-x-2">
+      <span class="text-2xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-pink-400 to-rose-600">
         Virella AI
-      </h1>
-
-      <div class="flex items-center gap-5 flex-wrap">
-
-        
-        <!-- Navigasi Desktop -->
-<div class="hidden md:flex items-center space-x-8 font-medium text-slate-600 dark:text-slate-300">
-  <a href="#home" class="hover:text-pink-500">Beranda</a>
-  <a href="#features" class="hover:text-pink-500">Fitur</a>
-  <a href="#pricing" class="hover:text-pink-500">Harga</a>
-</div>
-        <button onclick="ubahMode()"
-          class="bg-pink-100 text-pink-700 px-4 py-2 rounded-full font-semibold">
-          <span id="modeIcon">🌙</span>
-          <span id="modeText">Gelap</span>
-        </button>
-
-      </div>
+      </span>
     </div>
-  </nav>
 
+    <!-- NAVIGASI DESKTOP -->
+    <div class="hidden md:flex items-center space-x-8 font-medium text-[#594550] dark:text-pink-100">
 
-  <!-- BERANDA -->
-  <section id="home" class="py-20 text-center px-6">
+      <a href="#home"
+        class="hover:text-pink-500 dark:hover:text-pink-300 transition">
+        Beranda
+      </a>
 
-    <p class="text-pink-500 font-semibold mb-4">
-      WELCOME TO VIRELLA AI
-    </p>
+      <a href="#features"
+        class="hover:text-pink-500 dark:hover:text-pink-300 transition">
+        Fitur
+      </a>
 
-    <h2 class="text-4xl md:text-5xl font-extrabold mb-6">
-      Technology Made <span class="text-pink-500">Smarter</span>
-    </h2>
+      <a href="#pricing"
+        class="hover:text-pink-500 dark:hover:text-pink-300 transition">
+        Harga
+      </a>
 
-    <p class="description text-gray-600 max-w-2xl mx-auto leading-relaxed mb-8">
-      Virella AI hadir sebagai solusi teknologi modern
-      untuk membantu pekerjaan menjadi lebih mudah,
-      cepat, dan efisien.
-    </p>
+    </div>
 
-    <a href="#pricing"
-      class="pink-button inline-block px-8 py-3 rounded-full font-bold shadow-md">
-      Get Started →
-    </a>
+    <!-- DARK MODE & GET STARTED -->
+    <div class="flex items-center space-x-4">
 
-  </section>
+      <!-- TOMBOL MODE GELAP -->
+      <button
+        onclick="document.documentElement.classList.toggle('dark')"
+        class="p-2 rounded-lg bg-pink-50 dark:bg-[#493443] text-pink-700 dark:text-pink-200 hover:bg-pink-100 dark:hover:bg-[#604454] transition"
+        aria-label="Toggle Dark Mode">
 
+        <span class="dark:hidden">🌙</span>
+        <span class="hidden dark:inline">☀️</span>
 
+      </button>
+
+      <!-- TOMBOL GET STARTED -->
+      <a href="#pricing"
+        class="hidden sm:inline-block px-5 py-2 text-sm font-semibold text-white bg-[#d987ad] hover:bg-[#c66f98] rounded-lg shadow-md transition">
+
+        Get Started →
+
+      </a>
+
+    </div>
+
+  </div>
+</nav>
+    
   <!-- FITUR -->
   <section id="features" class="soft-section bg-pink-50 py-16">
 
