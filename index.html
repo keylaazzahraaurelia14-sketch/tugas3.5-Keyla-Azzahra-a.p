@@ -1,75 +1,174 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Virella AI</title>
+
   <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #fff7fa;
+      color: #44343c;
+      transition: 0.3s;
+    }
+
+    .dark-mode {
+      background: #211923;
+      color: #fcecf4;
+    }
+
+    .dark-mode .navbar,
+    .dark-mode .feature-card,
+    .dark-mode .starter-card,
+    .dark-mode .result-card {
+      background: #352a38;
+      color: #fff0f6;
+    }
+
+    .dark-mode .soft-section {
+      background: #2a202e;
+    }
+
+    .dark-mode .description {
+      color: #e0cbd8;
+    }
+
+    .dark-mode .starter-card p,
+    .dark-mode .starter-card li,
+    .dark-mode .feature-card p {
+      color: #e0cbd8;
+    }
+
+    .dark-mode .starter-card h3,
+    .dark-mode .feature-card h3 {
+      color: #fff0f6;
+    }
+
+    .pink-button {
+      background: #d987ad;
+      color: white;
+    }
+
+    .pink-button:hover {
+      background: #c66f98;
+    }
+  </style>
 </head>
 
-<body class="bg-gray-50">
+<body id="body">
 
   <!-- NAVBAR -->
-  <nav class="bg-white shadow-md py-5">
-    <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
+  <nav class="navbar bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex flex-wrap justify-between items-center gap-4">
 
-      <h1 class="text-2xl font-bold text-blue-600">
+      <h1 class="text-2xl font-extrabold text-pink-500">
         Virella AI
       </h1>
 
-      <div class="flex items-center gap-5">
-        <a href="#features" class="text-gray-700">Fitur</a>
-        <a href="#pricing" class="text-gray-700">Harga</a>
+      <div class="flex items-center gap-5 flex-wrap">
 
-        <a href="#pricing"
-          class="bg-blue-600 text-white px-5 py-3 rounded-xl font-bold hover:bg-blue-700">
-          Get Started →
-        </a>
+        <a href="#home" class="hover:text-pink-500">Beranda</a>
+
+        <a href="#features" class="hover:text-pink-500">Fitur</a>
+
+        <a href="#pricing" class="hover:text-pink-500">Harga</a>
+
+        <button onclick="ubahMode()"
+          class="bg-pink-100 text-pink-700 px-4 py-2 rounded-full font-semibold">
+          <span id="modeIcon">🌙</span>
+          <span id="modeText">Gelap</span>
+        </button>
+
       </div>
-
     </div>
   </nav>
 
 
-  <!-- BAGIAN FITUR -->
-  <section id="features" class="py-16">
+  <!-- BERANDA -->
+  <section id="home" class="py-20 text-center px-6">
+
+    <p class="text-pink-500 font-semibold mb-4">
+      WELCOME TO VIRELLA AI
+    </p>
+
+    <h2 class="text-4xl md:text-5xl font-extrabold mb-6">
+      Technology Made <span class="text-pink-500">Smarter</span>
+    </h2>
+
+    <p class="description text-gray-600 max-w-2xl mx-auto leading-relaxed mb-8">
+      Virella AI hadir sebagai solusi teknologi modern
+      untuk membantu pekerjaan menjadi lebih mudah,
+      cepat, dan efisien.
+    </p>
+
+    <a href="#pricing"
+      class="pink-button inline-block px-8 py-3 rounded-full font-bold shadow-md">
+      Get Started →
+    </a>
+
+  </section>
+
+
+  <!-- FITUR -->
+  <section id="features" class="soft-section bg-pink-50 py-16">
+
     <div class="max-w-6xl mx-auto px-6">
 
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-gray-800">
-          Fitur Unggulan Virella AI
+        <h2 class="text-3xl font-bold">
+          Fitur Unggulan Kami
         </h2>
-        <p class="text-gray-500 mt-3">
-          Teknologi pintar untuk membantu pekerjaan menjadi lebih mudah.
+
+        <p class="description text-gray-600 mt-3">
+          Teknologi pintar untuk kebutuhan digitalmu.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-3 gap-6">
+      <div class="grid md:grid-cols-3 gap-7">
 
-        <div class="bg-white p-7 rounded-2xl shadow-md border-t-4 border-blue-500">
+        <div class="feature-card bg-white p-8 rounded-2xl shadow-sm border-b-4 border-pink-300">
           <div class="text-4xl mb-5">⚡</div>
-          <h3 class="text-xl font-bold mb-3">Proses Cepat</h3>
-          <p class="text-gray-600">
-            Sistem mampu memproses perintah dan mengolah data
-            dengan cepat sehingga pekerjaan lebih efisien.
+
+          <h3 class="text-xl font-bold mb-3">
+            Proses Cepat
+          </h3>
+
+          <p class="description text-gray-600">
+            Membantu memproses perintah dan mengolah
+            data dengan cepat sehingga pekerjaan lebih efisien.
           </p>
         </div>
 
-        <div class="bg-white p-7 rounded-2xl shadow-md border-t-4 border-teal-500">
+        <div class="feature-card bg-white p-8 rounded-2xl shadow-sm border-b-4 border-pink-300">
           <div class="text-4xl mb-5">🛡️</div>
-          <h3 class="text-xl font-bold mb-3">Keamanan Terjamin</h3>
-          <p class="text-gray-600">
-            Data pengguna dilindungi dengan sistem keamanan
-            untuk menjaga informasi tetap aman.
+
+          <h3 class="text-xl font-bold mb-3">
+            Keamanan Terjamin
+          </h3>
+
+          <p class="description text-gray-600">
+            Melindungi informasi pengguna dengan
+            sistem keamanan untuk menjaga data.
           </p>
         </div>
 
-        <div class="bg-white p-7 rounded-2xl shadow-md border-t-4 border-purple-500">
+        <div class="feature-card bg-white p-8 rounded-2xl shadow-sm border-b-4 border-pink-300">
           <div class="text-4xl mb-5">🔗</div>
-          <h3 class="text-xl font-bold mb-3">Integrasi API</h3>
-          <p class="text-gray-600">
-            Mudah dihubungkan dengan aplikasi lain seperti
-            Slack, Notion, dan GitHub.
+
+          <h3 class="text-xl font-bold mb-3">
+            Integrasi API
+          </h3>
+
+          <p class="description text-gray-600">
+            Memudahkan koneksi dengan aplikasi lain
+            seperti Slack, Notion, dan GitHub.
           </p>
         </div>
 
@@ -78,47 +177,50 @@
   </section>
 
 
-  <!-- BAGIAN PRICING -->
-  <section id="pricing" class="py-20 bg-blue-50">
+  <!-- HARGA PAKET -->
+  <section id="pricing" class="py-20">
+
     <div class="max-w-5xl mx-auto px-6">
 
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-gray-800">
+        <h2 class="text-3xl font-bold">
           Pilih Paket Terbaik
         </h2>
-        <p class="text-gray-500 mt-3">
-          Tentukan paket sesuai kebutuhanmu.
+
+        <p class="description text-gray-600 mt-3">
+          Temukan paket yang sesuai dengan kebutuhanmu.
         </p>
       </div>
 
       <div class="grid md:grid-cols-2 gap-8">
 
         <!-- STARTER -->
-        <div class="bg-white rounded-3xl p-8 shadow-lg">
+        <div class="starter-card bg-white rounded-3xl p-8 shadow-md border border-pink-100">
 
-          <h3 class="text-2xl font-bold text-gray-800">
+          <h3 class="text-2xl font-bold">
             Starter
           </h3>
 
-          <p class="text-gray-500 mt-2">
+          <p class="description text-gray-500 mt-2">
             Cocok untuk pengguna individu.
           </p>
 
           <div class="my-7">
-            <span class="text-4xl font-bold text-blue-600">
+            <span class="text-4xl font-extrabold text-pink-500">
               Rp 99.000
             </span>
-            <span class="text-gray-500">/bulan</span>
+
+            <span class="description text-gray-500">/bulan</span>
           </div>
 
-          <ul class="space-y-4 text-gray-600 mb-8">
+          <ul class="space-y-4 mb-8">
             <li>✓ 10.000 Request AI / bulan</li>
             <li>✓ Akses Model Dasar</li>
             <li>✓ Dukungan Komunitas</li>
           </ul>
 
           <button onclick="pilihPaket('Starter')"
-            class="w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-blue-700">
+            class="pink-button w-full py-3 rounded-xl font-bold">
             Pilih Starter
           </button>
 
@@ -126,9 +228,9 @@
 
 
         <!-- PRO BUSINESS -->
-        <div class="bg-slate-900 text-white rounded-3xl p-8 shadow-xl">
+        <div class="bg-[#44313f] text-white rounded-3xl p-8 shadow-lg border-2 border-pink-300">
 
-          <span class="bg-yellow-400 text-black text-xs font-bold px-4 py-2 rounded-full">
+          <span class="bg-pink-200 text-pink-900 px-4 py-2 text-xs font-bold rounded-full">
             PALING POPULER
           </span>
 
@@ -136,25 +238,26 @@
             Pro Business
           </h3>
 
-          <p class="text-gray-300 mt-2">
-            Pilihan ideal untuk tim dan bisnis berkembang.
+          <p class="text-pink-100 mt-2">
+            Cocok untuk tim dan bisnis berkembang.
           </p>
 
           <div class="my-7">
-            <span class="text-4xl font-bold">
+            <span class="text-4xl font-extrabold text-pink-200">
               Rp 299.000
             </span>
-            <span class="text-gray-400">/bulan</span>
+
+            <span class="text-pink-100">/bulan</span>
           </div>
 
-          <ul class="space-y-4 text-gray-300 mb-8">
+          <ul class="space-y-4 mb-8 text-pink-50">
             <li>✓ Unlimited Request AI</li>
             <li>✓ Akses Model Tercepat</li>
             <li>✓ Integrasi API & Prioritas Support</li>
           </ul>
 
           <button onclick="pilihPaket('Pro Business')"
-            class="w-full bg-yellow-400 text-slate-900 py-3 rounded-xl font-bold hover:bg-yellow-300">
+            class="w-full bg-pink-200 text-pink-900 py-3 rounded-xl font-bold hover:bg-pink-300">
             Pilih Pro Business
           </button>
 
@@ -162,80 +265,148 @@
 
       </div>
 
-      <!-- HASIL PILIHAN PAKET -->
-      <div id="hasil" class="hidden mt-10 bg-white p-6 rounded-2xl shadow text-center">
-        <h3 class="text-xl font-bold text-blue-600">
+      <!-- KONFIRMASI PAKET -->
+      <div id="hasil" class="result-card hidden mt-10 bg-white p-7 rounded-2xl shadow-md text-center">
+
+        <h3 class="text-xl font-bold text-pink-500">
           Paket Berhasil Dipilih!
         </h3>
-        <p id="namaPaket" class="text-gray-600 mt-3"></p>
+
+        <p id="namaPaket" class="description mt-3"></p>
+
       </div>
 
     </div>
   </section>
 
-  
-<!-- FOOTER -->
-<footer class="bg-slate-900 text-white py-10">
 
-  <div class="max-w-6xl mx-auto px-6">
+  <!-- FOOTER -->
+  <footer class="bg-[#44313f] text-white py-12">
 
-    <div class="text-center">
+    <div class="max-w-6xl mx-auto px-6">
 
-      <h3 class="text-2xl font-bold text-blue-400">
-        Virella AI
-      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
 
-      <p class="text-gray-400 mt-3">
-        Smart Technology, Better Future.
-      </p>
+        <!-- IDENTITAS -->
+        <div>
+          <h2 class="text-2xl font-bold text-pink-200">
+            Virella AI
+          </h2>
 
-      <div class="flex flex-col sm:flex-row justify-center gap-6 mt-7">
+          <p class="text-pink-100 mt-4 leading-relaxed">
+            Smart Technology, Better Future.
+            Solusi digital modern untuk masa depan.
+          </p>
+        </div>
 
-        <!-- NOMOR TELEPON -->
-        <a href="https://wa.me/62895351076799"
-          target="_blank"
-          class="text-gray-300 hover:text-green-400 transition">
-          ☎ WhatsApp: 0895-3510-76799
-        </a>
 
-        <!-- INSTAGRAM -->
-        <a href="https://www.instagram.com/cceyla.s/"
-          target="_blank"
-          class="text-gray-300 hover:text-pink-400 transition">
-          ◎ Instagram: @cceyla.s
-        </a>
+        <!-- KONTAK KAMI -->
+        <div>
+          <h3 class="text-lg font-bold mb-5 text-pink-200">
+            Kontak Kami
+          </h3>
+
+          <div class="space-y-4 text-pink-50">
+
+            <p>
+              ✉ Email:
+              <a href="mailto:emailkamu@gmail.com"
+                class="hover:text-pink-300">
+                emailkamu@gmail.com
+              </a>
+            </p>
+
+            <p>
+              ☎ Telepon:
+              <a href="https://wa.me/62895351076799"
+                target="_blank"
+                class="hover:text-pink-300">
+              </a>
+            </p>
+
+          </div>
+        </div>
+
+
+        <!-- MEDIA SOSIAL -->
+        <div>
+          <h3 class="text-lg font-bold mb-5 text-pink-200">
+            Media Sosial
+          </h3>
+
+          <div class="space-y-4 text-pink-50">
+
+            <p>
+              ◎ Instagram:
+              <a href="https://www.instagram.com/cceyla.s?hvrq=MjZmam9teTI0ZGh3"
+                target="_blank"
+                class="hover:text-pink-300">
+              </a>
+            </p>
+
+            <p>
+              ♪ TikTok:
+              <a href="https://www.tiktok.com/@114fileees_"
+                target="_blank"
+                class="hover:text-pink-300">
+              </a>
+            </p>
+
+          </div>
+        </div>
 
       </div>
 
-      <div class="border-t border-gray-700 mt-8 pt-6">
-        <p class="text-sm text-gray-500">
+      <div class="border-t border-pink-200/20 mt-10 pt-6 text-center">
+
+        <p class="text-sm text-pink-100">
           © 2026 Virella AI. All Rights Reserved.
         </p>
+
       </div>
 
     </div>
-
-  </div>
-
-</footer>
-    
+  </footer>
 
 
   <!-- JAVASCRIPT -->
   <script>
+
+    // PILIH PAKET
     function pilihPaket(nama) {
+
       document.getElementById("hasil").classList.remove("hidden");
 
-      document.getElementById("namaPaket").innerHTML =
+      document.getElementById("namaPaket").innerText =
         "Kamu telah memilih paket " + nama +
         ". Silakan lanjutkan ke proses berikutnya.";
 
       document.getElementById("hasil").scrollIntoView({
-        behavior: "smooth"
+        behavior: "smooth",
+        block: "center"
       });
+
     }
+
+
+    // MODE TERANG DAN GELAP
+    function ubahMode() {
+
+      document.getElementById("body").classList.toggle("dark-mode");
+
+      let gelap = document.getElementById("body")
+        .classList.contains("dark-mode");
+
+      document.getElementById("modeIcon").innerText =
+        gelap ? "☀️" : "🌙";
+
+      document.getElementById("modeText").innerText =
+        gelap ? "Terang" : "Gelap";
+
+    }
+
   </script>
 
 </body>
   </html>
-              
+          
