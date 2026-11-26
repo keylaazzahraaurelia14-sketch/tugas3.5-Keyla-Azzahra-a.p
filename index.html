@@ -64,55 +64,49 @@
 <body id="body">
 
   
-<!-- NAVBAR VIRELLA AI -->
-<nav class="sticky top-0 z-50 bg-white/85 dark:bg-[#30232d]/90 backdrop-blur-md border-b border-pink-100 dark:border-[#59404f]">
 
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+<!-- NAVBAR -->
+<nav class="navbar sticky top-0 z-50 bg-white/90 dark:bg-[#30232d]/95 backdrop-blur-md border-b border-pink-100 dark:border-[#59404f]">
 
-    <!-- BRAND / LOGO -->
-    <div class="flex items-center space-x-2">
-      <span class="text-2xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-pink-400 to-rose-600">
-        Virella AI
-      </span>
-    </div>
+  <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
 
-    <!-- NAVIGASI DESKTOP -->
-    <div class="hidden md:flex items-center space-x-8 font-medium text-[#594550] dark:text-pink-100">
+    <!-- LOGO -->
+    <h1 class="text-2xl font-extrabold text-pink-500">
+      Virella AI
+    </h1>
+
+    <!-- MENU NAVBAR -->
+    <div class="flex items-center gap-8 font-medium text-[#594550] dark:text-pink-100">
 
       <a href="#home"
-        class="hover:text-pink-500 dark:hover:text-pink-300 transition">
+        class="hover:text-pink-500 transition">
         Beranda
       </a>
 
       <a href="#features"
-        class="hover:text-pink-500 dark:hover:text-pink-300 transition">
+        class="hover:text-pink-500 transition">
         Fitur
       </a>
 
       <a href="#pricing"
-        class="hover:text-pink-500 dark:hover:text-pink-300 transition">
+        class="hover:text-pink-500 transition">
         Harga
       </a>
 
     </div>
 
-    <!-- DARK MODE & GET STARTED -->
-    <div class="flex items-center space-x-4">
+    <!-- MODE GELAP DAN GET STARTED -->
+    <div class="flex items-center gap-4">
 
-      <!-- TOMBOL MODE GELAP -->
-      <button
-        onclick="document.documentElement.classList.toggle('dark')"
-        class="p-2 rounded-lg bg-pink-50 dark:bg-[#493443] text-pink-700 dark:text-pink-200 hover:bg-pink-100 dark:hover:bg-[#604454] transition"
-        aria-label="Toggle Dark Mode">
+      <button onclick="ubahMode()"
+        class="p-2 rounded-lg bg-pink-100 dark:bg-[#493443] text-pink-700 dark:text-pink-200 hover:bg-pink-200 transition">
 
-        <span class="dark:hidden">🌙</span>
-        <span class="hidden dark:inline">☀️</span>
+        <span id="modeIcon">🌙</span>
 
       </button>
 
-      <!-- TOMBOL GET STARTED -->
       <a href="#pricing"
-        class="hidden sm:inline-block px-5 py-2 text-sm font-semibold text-white bg-[#d987ad] hover:bg-[#c66f98] rounded-lg shadow-md transition">
+        class="bg-[#d987ad] hover:bg-[#c66f98] text-white px-5 py-2 rounded-lg font-semibold transition">
 
         Get Started →
 
@@ -122,6 +116,7 @@
 
   </div>
 </nav>
+  
     
   <!-- FITUR -->
   <section id="features" class="soft-section bg-pink-50 py-16">
